@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      target: builder
+    command: npm run dev
+    environment:
+      NODE_ENV: development
+    volumes:
+      - ./src:/app/src
+    ports:
+      - "3000:3000"
